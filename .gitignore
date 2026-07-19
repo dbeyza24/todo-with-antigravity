@@ -1,0 +1,29 @@
+# Node.js dependencies
+node_modules/
+nodered/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node-RED specific files (sessions, backups)
+nodered/.config.json
+nodered/.config.json.backup
+nodered/.sessions.json
+nodered/.flows.json.backup
+
+# Database files
+nodered/data/*
+!nodered/data/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

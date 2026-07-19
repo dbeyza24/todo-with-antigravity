@@ -1,0 +1,17 @@
+{
+  "name": "todo-nodered",
+  "version": "1.0.0",
+  "description": "Node-RED ile gelistirilmis Todo uygulamasi",
+  "scripts": {
+    "start": "node-red -u ./",
+    "dev": "node-red -u ./"
+  },
+  "keywords": [
+    "node-red",
+    "todo",
+    "sqlite"
+  ],
+  "dependencies": {
+    "node-red-node-sqlite": "~2.0.1"
+  }
+}
